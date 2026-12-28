@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Max Woehrman
 
-<!--
-**maxenwoehrman-cell/maxenwoehrman-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an honors physics student at Ohio State (expected May 2028), working toward a certificate in computational physics. I use machine learning and signal processing to find weak signals in noisy physical data.
 
-Here are some ideas to get you started:
+## Research
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**ANITA neutrino detector data** (PURA, Ohio State Department of Physics)
+ANITA flew on a balloon over Antarctica listening for radio pulses from high-energy neutrinos. I wrote a filter that works out where the sun is relative to the balloon and rejects events coming from that direction.
+*Python, Astropy, pandas, Ohio Supercomputer Center*
+
+## Projects
+
+**Tin and tungsten deposit mapping with machine learning**
+A neural network that uses magnetic, gravity, and radiometric surveys to map where deposits are likely in northeast Tasmania. On areas held out from training, 90% of known deposits fell in the top 15% of the map.
+*Keras, scikit-learn, pandas*
+
+**[Muscle-controlled cursor](https://github.com/maxenwoehrman-cell/BCI)** (in progress)
+A system that will read forearm muscle signals, recognize five gestures, and turn them into cursor movement.
+*Python, NumPy, SciPy, BrainFlow, ESP32*
+
+## Tools
+
+Python, R, Java, Mathematica, LaTeX, Git, Linux
