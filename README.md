@@ -14,7 +14,7 @@ ANITA flew on a balloon over Antarctica listening for radio pulses from high-ene
 
 ## Projects
 
-### Tin and tungsten deposit mapping with machine learning
+### [Tin and tungsten deposit mapping with machine learning](https://github.com/maxenwoehrman-cell/tin-tungsten-prospectivity)
 
 A neural network that uses magnetic, gravity, and radiometric surveys to map where deposits are likely in northeast Tasmania. On areas held out from training, 90% of known deposits fell in the top 15% of the map.
 
